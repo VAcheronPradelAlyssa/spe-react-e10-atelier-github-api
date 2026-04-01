@@ -1,0 +1,24 @@
+@use 'reset';
+@use 'vars';
+
+body {
+  font-family: sans-serif;
+}
+
+// on veut un sélecteur plus spécifique que "body" pour pouvoir prendre la priorité
+// sur la couleur définie par semantic-ui
+html body {
+  background-color: #bdc3c7;
+}
+
+/* 
+  // or you can import your own font
+  @font-face {
+    font-family: 'Roboto';
+    src: url('../assets/fonts/Roboto-Regular.ttf');
+  }
+
+  body {
+    font-family: 'Roboto', sans-serif;
+  }
+*/

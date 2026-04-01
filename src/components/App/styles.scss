@@ -1,0 +1,18 @@
+.app {
+  width: 500px;
+  margin: 0 auto;
+  background-color: #ecf0f1;
+  padding: 1rem;
+  /* 1 vh représente 1% de la hauteur de la zone visible dans le navigateur
+   (viewport) */
+  min-height: 100vh;
+
+  .logo-github {
+    text-align: center;
+
+    img {
+      width: 150px;
+    }
+  }
+}
+
